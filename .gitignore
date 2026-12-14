@@ -1,0 +1,18 @@
+# Сборка
+bin/
+*.o
+*.obj
+*.exe
+
+# Рабочие файлы из текущего каталога; tests/data нужен тестам
+data/
+logs/
+!tests/data/
+key_info.txt
+temp_raw.bin
+Test_Omac_out.txt
+
+# Временные файлы тестов и замера скорости
+test_*.bin
+bench_*.bin
+*.seq
